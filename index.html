@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Solusi Tugas CSS Komponen</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">  
+    <h1>Solusi Tugas CSS Komponen</h1>                                                                        
+
+    <!-- Alert Box -->
+    <section class="card">
+      <h2>1. Dismissible Alert</h2>
+      <div class="alert success">
+        <strong>Informasi Penting:</strong> Ini adalah contoh notifikasi sukses. Klik "X" untuk menutup.
+        <span class="close-btn" onclick="this.parentElement.style.display='none';">&times;</span>
+      </div>
+    </section>
+
+    <!-- Profile Card -->
+    <section class="card">
+      <h2>2. Profile Card dengan Status Badge</h2>
+      <div class="profile-card">
+        <img src="img/233f7e66-dc40-4c29-94b4-e4220860b3c3.jpeg" alt="Profile">
+        <div class="status"></div>
+        <h3>Ahmad Sutan Fahreyzie</h3>
+        <p>UI/UX Designer</p>
+      </div>
+    </section>
+
+    <!-- Pricing Cards -->
+    <section class="card">
+      <h2>3. Responsive Pricing Cards</h2>
+      <div class="pricing-container">
+        <div class="pricing-card">
+          <h3 class="blue">Paket Dasar</h3>
+          <p class="price">$150</p>
+          <ul>
+            <li>5 Pengguna</li>
+            <li>2 GB Penyimpanan</li>
+            <li>Dukungan Email</li>
+          </ul>
+          <button class="btn blue">Pilih Dasar</button>
+        </div>
+
+        <div class="pricing-card highlight">
+          <h3 class="red">Paket PRO</h3>
+          <p class="price red">$499</p>
+          <ul>
+            <li><strong>20 Pengguna</strong></li>
+            <li><strong>10 GB Penyimpanan</strong></li>
+            <li>Dukungan Prioritas</li>
+          </ul>
+          <button class="btn red">Beli PRO</button>
+        </div>
+
+        <div class="pricing-card">
+          <h3 class="green">Paket Bisnis</h3>
+          <p class="price">$999</p>
+          <ul>
+            <li>Tidak Terbatas</li>
+            <li>50 GB Penyimpanan</li>
+            <li>Dukungan 24/7</li>
+          </ul>
+          <button class="btn green">Hubungi Kami</button>
+        </div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
